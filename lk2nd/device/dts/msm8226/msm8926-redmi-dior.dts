@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: BSD-3-Clause
+
+#include <skeleton64.dtsi>
+#include <lk2nd.dtsi>
+
+/ {
+	qcom,msm-id = <0xc8 0x20000 0xe0 0x20000 0xc8 0x00 0xe0 0x00 0xc8 0x10001 0xe0 0x10001>;
+	qcom,board-id = <0x0c 0x00>;
+};
+
+&lk2nd {
+	model = "Xiaomi Redmi Note 1 LTE (dior)";
+	compatible = "xiaomi,dior";
+
+	//FIXME: lk2nd,dtb-files = "msm8226-xiaomi-dior";
+};

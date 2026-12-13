@@ -21,6 +21,7 @@ QCDTBS += \
 	$(LOCAL_DIR)/msm8926-lg-vfp.dtb \
 	$(LOCAL_DIR)/msm8926-samsung.dtb \
 	$(LOCAL_DIR)/msm8926-v2-720p-mtp.dtb \
+	$(LOCAL_DIR)/msm8926-redmi-dior.dtb \
 
 DTBS += \
 	$(LOCAL_DIR)/lumia.dtb \
